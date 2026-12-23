@@ -122,6 +122,7 @@ export default function Projects() {
                       : "(max-width: 768px) 100vw, 50vw"
                   }
                   priority={project.featured}
+                  unoptimized
                   className="project-image-element"
                 />
 
