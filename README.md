@@ -1,8 +1,11 @@
 # Coste.Dev — Developer Portfolio
 
-\<p align="center">   \<strong>A personal portfolio showcasing my work, technical skills and approach to full-stack development.\</strong> \</p>
+**A personal portfolio showcasing my work, technical skills and approach to full-stack development.**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js](https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/React-19.3.1-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19.3.1-61DAFB?logo=react\&logoColor=black)" alt="React" />   \<img src="[https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript\&logoColor=white)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-4.3.3-06B6D4?logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-4.3.3-06B6D4?logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS" /> \</p>
+![Next.js](https://img.shields.io/badge/Next.js-16.5.3-black?logo=next.js)
+![React](https://img.shields.io/badge/React-19.3.1-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.3.3-06B6D4?logo=tailwindcss&logoColor=white)
 
 ---
 
@@ -10,9 +13,7 @@
 
 **Coste.Dev** is my personal developer portfolio, designed to present my professional background, selected projects and technical capabilities.
 
-The portfolio focuses on a clean, modern interface with a dark visual identity, clear navigation and responsive layouts.
-
-It showcases my approach to building digital products, from frontend interfaces to full-stack application development.
+The portfolio features a modern dark interface, clear navigation and responsive layouts. It showcases my approach to building digital products, from frontend interfaces to full-stack application development.
 
 ## Features
 
@@ -22,7 +23,7 @@ It showcases my approach to building digital products, from frontend interfaces 
 - **About section** — professional background and development principles.
 - **Technical skills** — technologies grouped by development area.
 - **Contact and social links** — direct access to my professional profiles.
-- **Reusable components** — a modular component structure for maintainability.
+- **Reusable components** — modular component architecture for maintainability.
 
 ## Featured Projects
 
@@ -46,14 +47,14 @@ A responsive barbershop website featuring service information and an appointment
 
 ## Tech Stack
 
-| Area                | Technologies                           |
-| ------------------- | -------------------------------------- |
-| Frontend            | React, Next.js, TypeScript, JavaScript |
-| Styling             | Tailwind CSS, CSS                      |
-| Backend             | Node.js, Express.js, REST APIs         |
-| Database & Services | PostgreSQL, Supabase, MongoDB          |
-| UI & Icons          | Lucide React                           |
-| Development Tools   | Git, GitHub, npm                       |
+| Area | Technologies |
+|---|---|
+| Frontend | React, Next.js, TypeScript, JavaScript |
+| Styling | Tailwind CSS, CSS |
+| Backend | Node.js, Express.js, REST APIs |
+| Database & Services | PostgreSQL, Supabase, MongoDB |
+| UI & Icons | Lucide React |
+| Development Tools | Git, GitHub, npm |
 
 ## Project Structure
 
@@ -67,13 +68,12 @@ coste-portfolio/
 │   ├── layout/
 │   │   ├── Navbar.tsx
 │   │   └── Footer.tsx
-│   ├── sections/
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Projects.tsx
-│   │   ├── TechStack.tsx
-│   │   └── Contact.tsx
-│   └── ui/
+│   └── sections/
+│       ├── Hero.tsx
+│       ├── About.tsx
+│       ├── Projects.tsx
+│       ├── TechStack.tsx
+│       └── Contact.tsx
 ├── public/
 │   └── images/
 ├── next.config.ts
@@ -118,12 +118,12 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Available Scripts
 
-| Command         | Description                   |
-| --------------- | ----------------------------- |
-| `npm run dev`   | Starts the development server |
-| `npm run build` | Creates a production build    |
-| `npm run start` | Starts the production server  |
-| `npm run lint`  | Runs ESLint                   |
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run start` | Starts the production server |
+| `npm run lint` | Runs ESLint |
 
 ## Development Approach
 
@@ -137,7 +137,7 @@ I focus on building applications with:
 
 ## Author
 
-**Coste Ionut Petru**
+**Coste Ionut Petru**  
 Full Stack Developer · Dublin, Ireland
 
 - **GitHub:** [ionutpetru4046](https://github.com/ionutpetru4046)
@@ -145,8 +145,8 @@ Full Stack Developer · Dublin, Ireland
 
 ---
 
-\<p align="center">
-&#x20; Designed and built with purpose.
-&#x20; \<br />
-&#x20; \<strong>Coste.Dev © 2026\</strong>
-\</p>
+<p align="center">
+  Designed and built with purpose.
+  <br />
+  <strong>Coste.Dev © 2026</strong>
+</p>
