@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Menu, X } from "lucide-react";
+import { ArrowUpRight, Download, Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -33,9 +33,20 @@ export default function Navbar() {
           ))}
         </div>
 
-        <a href="#contact" className="nav-cta">
-          Let&apos;s talk <ArrowUpRight size={15} />
-        </a>
+        <div className="nav-actions">
+          <a
+            href="/Coste-Ionut-CV.pdf"
+            download="Coste-Ionut-CV.pdf"
+            className="nav-cv-link"
+          >
+            <Download size={15} />
+            Download CV
+          </a>
+
+          <a href="#contact" className="nav-cta">
+            Let&apos;s talk <ArrowUpRight size={15} />
+          </a>
+        </div>
 
         <button
           type="button"
@@ -62,6 +73,17 @@ export default function Navbar() {
               <ArrowUpRight size={16} />
             </a>
           ))}
+
+          <a
+            href="/Coste-Ionut-CV.pdf"
+            download="Coste-Ionut-CV.pdf"
+            className="nav-cv-link mobile-cv-link"
+            onClick={() => setMenuOpen(false)}
+          >
+            <Download size={16} />
+            Download CV
+          </a>
+
           <a
             href="#contact"
             className="button-primary mobile-nav-cta"
