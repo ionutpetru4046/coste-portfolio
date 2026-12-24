@@ -72,7 +72,7 @@ const projects = [
     ],
     status: "Live website",
     featured: false,
-    caseStudyHref: null,
+    caseStudyHref: "/projects/josh-turkish-barbers",
     href: "https://barbershop-website-chi.vercel.app/",
     linkLabel: "Visit live website",
   },
