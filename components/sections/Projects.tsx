@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUpRight, Code2, ExternalLink } from "lucide-react";
 
 const projects = [
@@ -23,29 +24,33 @@ const projects = [
     ],
     status: "In development",
     featured: true,
+    caseStudyHref: "/projects/invyra",
     href: null,
     linkLabel: "Currently in development",
   },
   {
     number: "02",
     name: "Expert Automotive",
-    category: "BUSINESS WEBSITE",
+    category: "FULL-STACK WEB APPLICATION",
     description:
-      "A modern automotive website designed to present garage services through a polished, responsive interface. Built to create a clear customer journey and deliver a consistent experience across devices.",
+      "A full-stack automotive service platform featuring responsive service pages, customer authentication, online booking and protected admin management.",
     image: "/images/expert-automotive.png",
     imageAlt: "Expert Automotive website homepage",
-    imageCaption: "AUTOMOTIVE BUSINESS WEBSITE",
+    imageCaption: "AUTOMOTIVE SERVICE & BOOKING PLATFORM",
     technologies: [
       "React",
       "JavaScript",
       "Vite",
-      "React Router",
-      "Axios",
-      "CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Mongoose",
     ],
     status: "Live website",
     featured: false,
-    href: "https://ionutpetru4046.github.io/expert-automotive",
+    caseStudyHref: "/projects/expert-automotive",
+    href: "https://mechanic-website-tau.vercel.app/",
     linkLabel: "Visit live website",
   },
   {
@@ -67,6 +72,7 @@ const projects = [
     ],
     status: "Live website",
     featured: false,
+    caseStudyHref: null,
     href: "https://barbershop-website-chi.vercel.app/",
     linkLabel: "Visit live website",
   },
@@ -87,7 +93,7 @@ export default function Projects() {
           </div>
 
           <p className="section-description">
-            A selection of products and digital experiences I've worked on,
+            A selection of products and digital experiences I&apos;ve worked on,
             combining thoughtful design with practical engineering.
           </p>
         </div>
@@ -145,7 +151,12 @@ export default function Projects() {
                 </div>
 
                 <div className="project-action">
-                  {project.href ? (
+                  {project.caseStudyHref ? (
+                    <Link href={project.caseStudyHref} className="project-link">
+                      View case study
+                      <ArrowUpRight size={17} />
+                    </Link>
+                  ) : project.href ? (
                     <a
                       href={project.href}
                       target="_blank"
